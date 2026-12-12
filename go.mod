@@ -1,6 +1,6 @@
 module github.com/azure/peerd
 
-go 1.24.1
+go 1.25
 
 require (
 	github.com/alexflint/go-arg v1.5.1
@@ -69,7 +69,7 @@ require (
 	github.com/jackpal/go-nat-pmp v1.0.2 // indirect
 	github.com/josharian/intern v1.0.0 // indirect
 	github.com/json-iterator/go v1.1.12 // indirect
-	github.com/klauspost/compress v1.18.0 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/koron/go-ssdp v0.0.5 // indirect
 	github.com/kylelemons/godebug v1.1.0 // indirect
 	github.com/leodido/go-urn v1.4.0 // indirect
